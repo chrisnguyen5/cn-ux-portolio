@@ -31,7 +31,7 @@ import { SidebarDemo } from "@/components/SidebarDemo";
 import { TimelineDemo } from "@/components/TimelineDemo";
 import { PointerHighlightDemo } from "@/components/PointerHighlightDemo";
 import { BackgroundCubesGridDemo } from "@/components/BackgroundCubesGridDemo";
-import { BentoGrid } from "@/components/ui/bento-grid";
+import { BentoGrid, BentoGridItem } from "@/components/ui/bento-grid";
 import { HeroSectionOne } from "@/components/HeroSectionOne";
 import { BackgroundBeamsWithCollisionDemo } from "@/components/BackgroundBeamsWithCollisionDemo";
 import { CloudShaderHeroDemo } from "@/components/CloudShaderDemo";
@@ -40,7 +40,8 @@ import { FeyCards } from "@/blocks/fey-cards";
 import { WobbleCardDemo } from "@/components/WobbleCardDemo"; 
 import { FeaturesSectionDemo } from "@/components/FeaturesSectionDemo";
 import { Globe3DDemoThird } from "@/components/Globe3DDemoThird";
-
+import { ExpandableCardDemo } from "@/components/ExpandableCardDemo";
+import { AnimatedTestimonialsDemo } from "@/components/AnimatedTestimonialsDemo";
 
 
 
@@ -54,8 +55,12 @@ export default function Home() {
         <HeroParallaxDemo />
           <CloudShaderHeroDemo />
           <MacbookScrollDemo /> 
+            {/* <ExpandableCardDemo /> */}
+            <StickyScrollRevealDemo />
+          {/* <AppleCardsCarouselDemo /> */}
           <InfiniteMovingCardsDemo />
           <HeroSectionOne />
+          <FloatingDockDemo />
     </div>
   );
 }

@@ -17,28 +17,28 @@ import Image from "next/image";
 
 export function FloatingDockDemo() {
   const links = [
-    {
-      title: "Home",
-      icon: (
-        <IconHome className="h-full w-full text-neutral-500 dark:text-neutral-300" />
-      ),
-      href: "#",
-    },
+    // {
+    //   title: "Home",
+    //   icon: (
+    //     <IconHome className="h-full w-full text-neutral-500 dark:text-neutral-300" />
+    //   ),
+    //   href: "#",
+    // },
 
-    {
-      title: "Projects",
-      icon: (
-        <IconAppWindow className="h-full w-full text-neutral-500 dark:text-neutral-300" />
-      ),
-      href: "https://chrisnguyen.vercel.app/projects",
-    },
-    {
-      title: "Contact",
-      icon: (
-        <IconMailHeart className="h-full w-full text-neutral-500 dark:text-neutral-300" />
-      ),
-      href: "https://chrisnguyen.vercel.app/contact",
-    },
+    // {
+    //   title: "Projects",
+    //   icon: (
+    //     <IconAppWindow className="h-full w-full text-neutral-500 dark:text-neutral-300" />
+    //   ),
+    //   href: "https://chrisnguyen.vercel.app/projects",
+    // },
+    // {
+    //   title: "Contact",
+    //   icon: (
+    //     <IconMailHeart className="h-full w-full text-neutral-500 dark:text-neutral-300" />
+    //   ),
+    //   href: "https://chrisnguyen.vercel.app/contact",
+    // },
     {
       title: "Resume",
       icon: (
@@ -69,5 +69,6 @@ export function FloatingDockDemo() {
         items={links}
       />
     </div>
+    
   );
 }
