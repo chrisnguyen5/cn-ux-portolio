@@ -9,7 +9,7 @@ export function FlipWordsDemo() {
 
   return (
     <div className="h-[40rem] flex justify-center items-center px-4">
-      <div className="text-4xl md:text-7xl mx-auto font-light text-neutral-600 dark:text-white">
+      <div className="text-4xl md:text-7xl mx-auto font-light text-neutral-600 dark:text-white text-center">
       I'm Chris,<span className="font-serif font-bold italic">UX designer/developer</span>,
       <br/>
         I love to build
