@@ -42,6 +42,7 @@ import { FeaturesSectionDemo } from "@/components/FeaturesSectionDemo";
 import { Globe3DDemoThird } from "@/components/Globe3DDemoThird";
 import { ExpandableCardDemo } from "@/components/ExpandableCardDemo";
 import { AnimatedTestimonialsDemo } from "@/components/AnimatedTestimonialsDemo";
+import { Footer } from "@/components/Footer";
 
 
 
@@ -61,6 +62,7 @@ export default function Home() {
           <InfiniteMovingCardsDemo />
           <HeroSectionOne />
           <FloatingDockDemo />
+          <Footer />
     </div>
   );
 }
