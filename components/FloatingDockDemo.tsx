@@ -11,7 +11,8 @@ import {
   IconTerminal2,
   IconFileCv,
   IconMailHeart,
-  IconAppWindow
+  IconAppWindow,
+  IconBrandDribbble
 } from "@tabler/icons-react";
 import Image from "next/image";
 
@@ -40,11 +41,11 @@ export function FloatingDockDemo() {
     //   href: "https://chrisnguyen.vercel.app/contact",
     // },
     {
-      title: "Resume",
+      title: "Dribbble",
       icon: (
-        <IconFileCv className="h-full w-full text-neutral-500 dark:text-neutral-300" />
+        <IconBrandDribbble className="h-full w-full text-neutral-500 dark:text-neutral-300" />
       ),
-      href: "https://chrisnguyen.vercel.app/resume",
+      href: "https://dribbble.com/chrisnguyen5",
     },
 
     {

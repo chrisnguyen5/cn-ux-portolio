@@ -27,7 +27,7 @@ export function Footer() {
     },
   ];
   return (
-    <div className="flex items-center justify-center w-full">
+    <div className="flex items-center justify-center w-full mt-10">
       <p className="text-xs text-neutral-600">
         Site is hand-coded without AI and 100% with 💙 by Chris Nguyen. Copyright © 2026
       </p>
